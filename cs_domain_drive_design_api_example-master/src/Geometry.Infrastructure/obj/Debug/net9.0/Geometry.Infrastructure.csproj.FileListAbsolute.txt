@@ -1,0 +1,16 @@
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.deps.json
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.dll
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.pdb
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Domain.dll
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Domain.pdb
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.csproj.AssemblyReference.cache
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.AssemblyInfoInputs.cache
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.AssemblyInfo.cs
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.sourcelink.json
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.91CFF9ED.Up2Date
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.dll
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/refint/Geometry.Infrastructure.dll
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.pdb
+/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Infrastructure/obj/Debug/net9.0/ref/Geometry.Infrastructure.dll

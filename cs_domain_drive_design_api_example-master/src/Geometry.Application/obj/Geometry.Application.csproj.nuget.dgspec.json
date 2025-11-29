@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Application/Geometry.Application.csproj": {}
+  },
+  "projects": {
+    "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Application/Geometry.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Application/Geometry.Application.csproj",
+        "projectName": "Geometry.Application",
+        "projectPath": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Application/Geometry.Application.csproj",
+        "packagesPath": "/Users/chernojalloh/.nuget/packages/",
+        "outputPath": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/chernojalloh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/Geometry.Domain.csproj": {
+                "projectPath": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/Geometry.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/Geometry.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/Geometry.Domain.csproj",
+        "projectName": "Geometry.Domain",
+        "projectPath": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/Geometry.Domain.csproj",
+        "packagesPath": "/Users/chernojalloh/.nuget/packages/",
+        "outputPath": "/Users/chernojalloh/Documents/Software Design/Real-Assignment-8/cs_domain_drive_design_api_example-master/src/Geometry.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/chernojalloh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
